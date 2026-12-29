@@ -1,0 +1,21 @@
+{
+  "python": "3.15.3",
+  "os": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "scikit_learn": "1.10.0",
+  "random_state": 42,
+  "cli_args": {
+    "datasets": [
+      "municipality_growth",
+      "ai4i2020",
+      "venue_types",
+      "phiusiil"
+    ],
+    "n_splits": 5,
+    "phiusiil_sample_size": 20000,
+    "full_phiusiil": true,
+    "make_kaggle": true,
+    "n_jobs": -1
+  }
+}
