@@ -1,0 +1,140 @@
+{
+  "municipality_growth": {
+    "labels": [
+      "0",
+      "1"
+    ],
+    "matrix": [
+      [
+        27,
+        1
+      ],
+      [
+        3,
+        15
+      ]
+    ],
+    "n_test": 46,
+    "config": {
+      "scaler": "robust",
+      "add_missing_indicator": false,
+      "log_transform": false,
+      "keep_unknown": true,
+      "clip_closes_at_h": "none",
+      "n_neighbors": 15,
+      "weights": "uniform",
+      "metric": "euclidean",
+      "algorithm": "ball_tree",
+      "n_samples_used": 226,
+      "is_subsampled": false
+    }
+  },
+  "ai4i2020": {
+    "labels": [
+      "0",
+      "1"
+    ],
+    "matrix": [
+      [
+        1904,
+        28
+      ],
+      [
+        43,
+        25
+      ]
+    ],
+    "n_test": 2000,
+    "config": {
+      "scaler": "robust",
+      "add_missing_indicator": false,
+      "log_transform": false,
+      "keep_unknown": true,
+      "clip_closes_at_h": "none",
+      "n_neighbors": 1,
+      "weights": "uniform",
+      "metric": "euclidean",
+      "algorithm": "kd_tree",
+      "n_samples_used": 10000,
+      "is_subsampled": false
+    }
+  },
+  "venue_types": {
+    "labels": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "matrix": [
+      [
+        628,
+        72,
+        56,
+        46
+      ],
+      [
+        124,
+        328,
+        31,
+        62
+      ],
+      [
+        174,
+        75,
+        178,
+        13
+      ],
+      [
+        118,
+        76,
+        8,
+        126
+      ]
+    ],
+    "n_test": 2115,
+    "config": {
+      "scaler": "minmax",
+      "add_missing_indicator": true,
+      "log_transform": true,
+      "keep_unknown": true,
+      "clip_closes_at_h": "none",
+      "n_neighbors": 31,
+      "weights": "distance",
+      "metric": "euclidean",
+      "algorithm": "brute",
+      "n_samples_used": 10573,
+      "is_subsampled": false
+    }
+  },
+  "phiusiil": {
+    "labels": [
+      "0",
+      "1"
+    ],
+    "matrix": [
+      [
+        20175,
+        14
+      ],
+      [
+        1,
+        26969
+      ]
+    ],
+    "n_test": 47159,
+    "config": {
+      "scaler": "standard",
+      "add_missing_indicator": false,
+      "log_transform": true,
+      "keep_unknown": true,
+      "clip_closes_at_h": "none",
+      "n_neighbors": 3,
+      "weights": "uniform",
+      "metric": "manhattan",
+      "algorithm": "brute",
+      "n_samples_used": 235795,
+      "is_subsampled": false
+    }
+  }
+}
